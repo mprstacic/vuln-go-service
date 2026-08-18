@@ -1,0 +1,7 @@
+# Binary produced by `go build ./...` in the module root
+/vuln-go-service
+
+# Go test/fuzz artifacts
+*.test
+/testdata/fuzz/
+*.out
